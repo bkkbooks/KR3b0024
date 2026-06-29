@@ -1,0 +1,60 @@
+canonical_identifier: bkk:krp/KR3b0024/CHANT/v1
+canonical_location: https://kanripo.org/bkk/KR3b0024/CHANT/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 孫子兵法
+  identifiers:
+    krp: KR3b0024
+  tags:
+    tls-internal:
+    - swl
+    - tr-en
+    kr-categories: KR3b
+  source:
+    repository: tls-texts
+    path: data/tls/KR3b0024.xml
+  edition:
+    short: CHANT
+assets:
+  parts:
+  - {seq: 1, filename: KR3b0024_001-CHANT.yaml, hash: 'sha256:19a359cc44948cf0e74a3a39324d0c399b24329358495ad10b24078f0cde8489'}
+  - {seq: 2, filename: KR3b0024_002-CHANT.yaml, hash: 'sha256:7fc104082430c2fa6c7de9481b67de40a0d7fa859a82bebdc5b25cfee94b376e'}
+  - {seq: 3, filename: KR3b0024_003-CHANT.yaml, hash: 'sha256:471b2e2a45d79cb72bf9cdfbc5e83186963874182a9d0cf2a9a2610bacef92c0'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3b0024_001-CHANT.markers.yaml, hash: 'sha256:0e51e7575ba306a75b372daf382ae3806c3d0e1202776ee93b5f5b4cb33154d3'}
+  - {seq: 2, role: markers, filename: assets/KR3b0024_002-CHANT.markers.yaml, hash: 'sha256:4ad2acd8ca6294bd9ad943fe28ad95530614e20eb8d92dbcdb095154164e198e'}
+  - {seq: 3, role: markers, filename: assets/KR3b0024_003-CHANT.markers.yaml, hash: 'sha256:c059facfb35ca936dbf03627f0c793eb1af38ad3c2f2eef0e02a88ea4556761d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3b0024_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 63
+  label: 篇題木牘
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3b0024_CHANT_002-1a.1-h
+    span:
+    - body
+    - 0
+    - 3100
+  label: 計
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3b0024_CHANT_003-1a.1-h
+    span:
+    - body
+    - 0
+    - 1324
+  label: 吴問
+  type: section
+  level: 1
+hash: sha256:e5ca14393829fa452c1719f4c46ddb31ec79472709530f77b1ec8e40671f9713
