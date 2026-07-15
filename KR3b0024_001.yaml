@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 篇題木牘篇題木牘木牘釋文刑行十五九地軍用閒埶實火七埶三千李零復原表謀政地刑計行軍二千十五九地作戰軍爭用閒埶實虛火刑九變七埶三千
-  hash: sha256:7325cb4a1cfd99bc298ce0568f67bb97d300d9e09e554ff23eba5818abaff11d
+  text: 篇題木牘篇題木牘木牘釋文刑行十五九地軍用間藝實火七藝三千李零復原表謀政地刑計行軍二千十五九地作戰軍爭用間藝實虛火刑九變七藝三千
+  hash: sha256:b9c9d33a19e5dce7c64f9cde1f310b510614a1bdfba02a92f27b9b9902dac595
   markers:
   - {type: 'tls:head', offset: 0, content: '', id: KR3b0024_CHANT_001-1a.1-h}
 metadata:
@@ -15,4 +15,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3b0024.xml
-hash: sha256:19a359cc44948cf0e74a3a39324d0c399b24329358495ad10b24078f0cde8489
+hash: sha256:23589c6013b42035c5578a6cf89064e835e690041dd47b2142c8f10d98ae814b
